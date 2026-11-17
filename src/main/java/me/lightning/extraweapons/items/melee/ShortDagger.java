@@ -1,5 +1,6 @@
 package me.lightning.extraweapons.items.melee;
 
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.ItemBuilder;
 import me.lightning.extraweapons.Keys;
 import me.lightning.extraweapons.items.CustomItem;
@@ -24,6 +25,11 @@ public class ShortDagger extends CustomItem {
     @Override
     public String getID() {
         return "short_dagger";
+    }
+
+    @Override
+    public Category category() {
+        return Category.MELEE;
     }
 
     @Override

@@ -1,7 +1,7 @@
 package me.lightning.extraweapons.events;
 
 import me.lightning.extraweapons.ItemRegistry;
-import me.lightning.extraweapons.items.miscellaneous.WebShooter;
+import me.lightning.extraweapons.items.ranged.WebShooter;
 import me.lightning.extraweapons.items.throwables.FrostOrb;
 import me.lightning.extraweapons.items.throwables.InkBomb;
 import org.bukkit.entity.Projectile;

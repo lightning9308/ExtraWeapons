@@ -1,9 +1,6 @@
-package me.lightning.extraweapons.items.miscellaneous;
+package me.lightning.extraweapons.items.ranged;
 
-import me.lightning.extraweapons.Cooldown;
-import me.lightning.extraweapons.ExtraWeapons;
-import me.lightning.extraweapons.ItemBuilder;
-import me.lightning.extraweapons.Utils;
+import me.lightning.extraweapons.*;
 import me.lightning.extraweapons.items.CustomItem;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.TextColor;
@@ -27,6 +24,11 @@ public class WebShooter extends CustomItem {
     @Override
     public String getID() {
         return "web_shooter";
+    }
+
+    @Override
+    public Category category() {
+        return Category.RANGED;
     }
 
     @Override

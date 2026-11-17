@@ -1,5 +1,6 @@
 package me.lightning.extraweapons.armor.armorsets.crystal;
 
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.ItemBuilder;
 import me.lightning.extraweapons.Keys;
 import me.lightning.extraweapons.armor.CustomArmor;
@@ -25,6 +26,11 @@ public class CrystalLeggings extends CustomArmor {
     @Override
     public String getID() {
         return "crystal_leggings";
+    }
+
+    @Override
+    public Category category() {
+        return Category.ARMOR_SET;
     }
 
     @Override

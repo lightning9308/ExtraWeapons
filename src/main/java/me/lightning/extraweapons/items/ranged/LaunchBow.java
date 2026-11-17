@@ -1,5 +1,6 @@
 package me.lightning.extraweapons.items.ranged;
 
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.Cooldown;
 import me.lightning.extraweapons.ItemBuilder;
 import me.lightning.extraweapons.items.CustomItem;
@@ -26,6 +27,11 @@ public class LaunchBow extends CustomItem {
     @Override
     public String getID() {
         return "launch_bow";
+    }
+
+    @Override
+    public Category category() {
+        return Category.RANGED;
     }
 
     @Override

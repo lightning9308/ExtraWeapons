@@ -1,5 +1,6 @@
 package me.lightning.extraweapons.armor;
 
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.*;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.TextColor;
@@ -35,6 +36,11 @@ public class SpringBoots extends CustomArmor {
     @Override
     public String getID() {
         return "spring_boots";
+    }
+
+    @Override
+    public Category category() {
+        return Category.ARMOR;
     }
 
     @Override

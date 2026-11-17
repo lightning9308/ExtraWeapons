@@ -1,5 +1,6 @@
 package me.lightning.extraweapons.armor;
 
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.ItemBuilder;
 import me.lightning.extraweapons.Keys;
 import net.kyori.adventure.text.Component;
@@ -25,6 +26,11 @@ public class MoltenLeggings extends CustomArmor {
     @Override
     public String getID() {
         return "molten_leggings";
+    }
+
+    @Override
+    public Category category() {
+        return Category.ARMOR;
     }
 
     @Override

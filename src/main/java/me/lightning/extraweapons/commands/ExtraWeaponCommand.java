@@ -2,17 +2,15 @@ package me.lightning.extraweapons.commands;
 
 import me.lightning.extraweapons.ArmorRegistry;
 import me.lightning.extraweapons.ExtraWeapons;
+import me.lightning.extraweapons.Gui.ItemsGui;
 import me.lightning.extraweapons.ItemRegistry;
 import me.lightning.extraweapons.armor.CustomArmor;
 import me.lightning.extraweapons.items.CustomItem;
-import net.kyori.adventure.text.Component;
-import org.bukkit.Bukkit;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;
 import org.bukkit.command.TabCompleter;
 import org.bukkit.entity.Player;
-import org.bukkit.inventory.Inventory;
 import org.bukkit.util.StringUtil;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
@@ -70,15 +68,7 @@ public class ExtraWeaponCommand implements CommandExecutor, TabCompleter {
         }
 
         if (subCommand.equalsIgnoreCase("menu")) {
-            Inventory inv = Bukkit.createInventory(player, 45, Component.text("ExtraWeapons"));
-            for (CustomArmor armor : ArmorRegistry.getAll()) {
-                inv.addItem(armor.getItem());
-            }
-            for (CustomItem item : ItemRegistry.getAll()) {
-                inv.addItem(item.getItem());
-            }
-            player.openInventory(inv);
-
+            ItemsGui.MainGui().open(player);
             return true;
         }
 
@@ -98,13 +88,11 @@ public class ExtraWeaponCommand implements CommandExecutor, TabCompleter {
 
     @Override
     public @Nullable List<String> onTabComplete(@NotNull CommandSender sender, @NotNull Command command, @NotNull String s, @NotNull String[] args) {
+        final List<String> SUBCOMMANDS = List.of("get", "reload", "menu");
+        final List<String> matchingArgs = new ArrayList<>();
 
         if (args.length == 1) {
-            return List.of(
-                    "get",
-                    "reload",
-                    "menu"
-            );
+            return StringUtil.copyPartialMatches(args[0],SUBCOMMANDS, matchingArgs);
         }
 
         List<String> allItems = Stream.concat(

@@ -1,6 +1,7 @@
 package me.lightning.extraweapons.armor;
 
 import com.destroystokyo.paper.event.player.PlayerArmorChangeEvent;
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.ExtraWeapons;
 import me.lightning.extraweapons.Keys;
 import org.bukkit.configuration.file.FileConfiguration;
@@ -36,4 +37,6 @@ public abstract class CustomArmor {
         }
         return item;
     }
+
+    public abstract Category category();
 }

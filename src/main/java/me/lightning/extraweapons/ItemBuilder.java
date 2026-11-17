@@ -28,6 +28,7 @@ import java.util.function.Consumer;
 
 public class ItemBuilder implements Cloneable {
 
+    private boolean clean = false;
     private final ItemStack item;
     private ItemMeta meta;
 
@@ -110,6 +111,11 @@ public class ItemBuilder implements Cloneable {
 
     public ItemBuilder customModelData(Integer data) {
         meta.setCustomModelData(data);
+        return this;
+    }
+
+    public ItemBuilder clean() {
+        clean = true;
         return this;
     }
 
@@ -256,7 +262,9 @@ public class ItemBuilder implements Cloneable {
     }
 
     public ItemStack build() {
-        meta.addAttributeModifier(Attribute.GENERIC_LUCK, new AttributeModifier(Keys.stats,0.1, AttributeModifier.Operation.ADD_NUMBER));
+        if (!clean) {
+            meta.addAttributeModifier(Attribute.GENERIC_LUCK, new AttributeModifier(Keys.stats, 0.1, AttributeModifier.Operation.ADD_NUMBER));
+        }
         item.setItemMeta(meta);
         return item;
     }

@@ -1,5 +1,6 @@
 package me.lightning.extraweapons.items.melee;
 
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.ExtraWeapons;
 import me.lightning.extraweapons.ItemBuilder;
 import me.lightning.extraweapons.Keys;
@@ -25,6 +26,11 @@ public class DualBlades extends CustomItem {
     @Override
     public String getID() {
         return "dual_blades";
+    }
+
+    @Override
+    public Category category() {
+        return Category.MELEE;
     }
 
     @Override

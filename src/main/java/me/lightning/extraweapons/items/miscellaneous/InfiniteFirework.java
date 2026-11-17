@@ -1,5 +1,6 @@
 package me.lightning.extraweapons.items.miscellaneous;
 
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.ItemBuilder;
 import me.lightning.extraweapons.items.CustomItem;
 import net.kyori.adventure.text.Component;
@@ -16,6 +17,11 @@ public class InfiniteFirework extends CustomItem {
     @Override
     public String getID() {
         return "infinite_firework";
+    }
+
+    @Override
+    public Category category() {
+        return Category.MISC;
     }
 
     @Override

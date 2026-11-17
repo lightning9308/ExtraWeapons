@@ -1,5 +1,6 @@
 package me.lightning.extraweapons.items.ranged;
 
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.Cooldown;
 import me.lightning.extraweapons.ItemBuilder;
 import me.lightning.extraweapons.items.CustomItem;
@@ -24,6 +25,11 @@ public class ShortBow extends CustomItem {
     @Override
     public String getID() {
         return "shortbow";
+    }
+
+    @Override
+    public Category category() {
+        return Category.RANGED;
     }
 
     @Override

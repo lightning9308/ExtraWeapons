@@ -20,7 +20,8 @@ public final class ExtraWeapons extends JavaPlugin {
 
         getCommand("extraweapons").setExecutor(new ExtraWeaponCommand());
 
-        getServer().getPluginManager().registerEvents(new playerQuitListener(), this);
+        getServer().getPluginManager().registerEvents(new PlayerQuitListener(), this);
+        getServer().getPluginManager().registerEvents(new GuiListener(), this);
         getServer().getPluginManager().registerEvents(new PlayerJoinListener(), this);
         getServer().getPluginManager().registerEvents(new PickupListener(), this);
         getServer().getPluginManager().registerEvents(new EntityExhaustionListener(), this);

@@ -1,5 +1,6 @@
 package me.lightning.extraweapons.armor;
 
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.Cooldown;
 import me.lightning.extraweapons.ItemBuilder;
 import me.lightning.extraweapons.Keys;
@@ -35,6 +36,11 @@ public class ShockwaveChestplate extends CustomArmor {
     @Override
     public String getID() {
         return "shockwave_chestplate";
+    }
+
+    @Override
+    public Category category() {
+        return Category.ARMOR;
     }
 
     @Override

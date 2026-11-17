@@ -1,5 +1,6 @@
 package me.lightning.extraweapons.items.ranged;
 
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.ExtraWeapons;
 import me.lightning.extraweapons.ItemBuilder;
 import me.lightning.extraweapons.items.CustomItem;
@@ -21,6 +22,11 @@ public class TrackerBow extends CustomItem {
     @Override
     public String getID() {
         return "tracker_bow";
+    }
+
+    @Override
+    public Category category() {
+        return Category.RANGED;
     }
 
     @Override

@@ -1,5 +1,6 @@
 package me.lightning.extraweapons.items.throwables;
 
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.Cooldown;
 import me.lightning.extraweapons.ExtraWeapons;
 import me.lightning.extraweapons.ItemBuilder;
@@ -32,6 +33,11 @@ public class InkBomb extends CustomItem {
     @Override
     public String getID() {
         return "ink_bomb";
+    }
+
+    @Override
+    public Category category() {
+        return Category.THROWABLES;
     }
 
     @Override

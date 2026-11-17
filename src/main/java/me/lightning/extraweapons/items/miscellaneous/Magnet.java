@@ -1,5 +1,6 @@
 package me.lightning.extraweapons.items.miscellaneous;
 
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.Cooldown;
 import me.lightning.extraweapons.ItemBuilder;
 import me.lightning.extraweapons.Utils;
@@ -28,6 +29,11 @@ public class Magnet extends CustomItem {
     @Override
     public String getID() {
         return "magnet";
+    }
+
+    @Override
+    public Category category() {
+        return Category.MISC;
     }
 
     @Override

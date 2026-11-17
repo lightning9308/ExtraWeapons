@@ -1,6 +1,7 @@
 package me.lightning.extraweapons.armor;
 
 import com.destroystokyo.paper.event.player.PlayerArmorChangeEvent;
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.ItemBuilder;
 import me.lightning.extraweapons.Keys;
 import me.lightning.extraweapons.Utils;
@@ -29,6 +30,11 @@ public class BerserkerHelmet extends CustomArmor {
     @Override
     public String getID() {
         return "berserker_helmet";
+    }
+
+    @Override
+    public Category category() {
+        return Category.ARMOR;
     }
 
     @Override

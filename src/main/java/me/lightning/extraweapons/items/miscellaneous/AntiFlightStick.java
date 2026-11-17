@@ -1,5 +1,6 @@
 package me.lightning.extraweapons.items.miscellaneous;
 
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.Cooldown;
 import me.lightning.extraweapons.ExtraWeapons;
 import me.lightning.extraweapons.ItemBuilder;
@@ -26,6 +27,11 @@ public class AntiFlightStick extends CustomItem {
     @Override
     public String getID() {
         return "antiflight_stick";
+    }
+
+    @Override
+    public Category category() {
+        return Category.MISC;
     }
 
     @Override

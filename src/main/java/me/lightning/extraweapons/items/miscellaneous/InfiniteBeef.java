@@ -1,5 +1,6 @@
 package me.lightning.extraweapons.items.miscellaneous;
 
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.Cooldown;
 import me.lightning.extraweapons.ItemBuilder;
 import me.lightning.extraweapons.items.CustomItem;
@@ -23,6 +24,11 @@ public class InfiniteBeef extends CustomItem {
     @Override
     public String getID() {
         return "infinite_beef";
+    }
+
+    @Override
+    public Category category() {
+        return Category.MISC;
     }
 
     @Override

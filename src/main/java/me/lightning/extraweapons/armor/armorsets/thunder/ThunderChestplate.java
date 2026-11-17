@@ -1,5 +1,6 @@
 package me.lightning.extraweapons.armor.armorsets.thunder;
 
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.ItemBuilder;
 import me.lightning.extraweapons.Keys;
 import me.lightning.extraweapons.armor.CustomArmor;
@@ -25,6 +26,11 @@ public class ThunderChestplate extends CustomArmor {
     @Override
     public String getID() {
         return "thunder_chestplate";
+    }
+
+    @Override
+    public Category category() {
+        return Category.ARMOR_SET;
     }
 
     @Override

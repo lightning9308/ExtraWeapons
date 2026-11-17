@@ -1,5 +1,6 @@
 package me.lightning.extraweapons.items;
 
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.ExtraWeapons;
 import me.lightning.extraweapons.Keys;
 import org.bukkit.configuration.file.FileConfiguration;
@@ -32,4 +33,6 @@ public abstract class CustomItem {
         }
         return item;
     }
+
+    public abstract Category category();
 }

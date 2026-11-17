@@ -1,5 +1,6 @@
 package me.lightning.extraweapons.items.melee;
 
+import me.lightning.extraweapons.Category;
 import me.lightning.extraweapons.Cooldown;
 import me.lightning.extraweapons.ItemBuilder;
 import me.lightning.extraweapons.Keys;
@@ -32,6 +33,11 @@ public class BlinkDagger extends CustomItem {
     @Override
     public String getID() {
         return "blink_dagger";
+    }
+
+    @Override
+    public Category category() {
+        return Category.MELEE;
     }
 
     @Override
