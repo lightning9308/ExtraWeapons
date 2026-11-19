@@ -10,6 +10,7 @@ import net.kyori.adventure.text.format.TextColor;
 import net.kyori.adventure.text.format.TextDecoration;
 import org.bukkit.Material;
 import org.bukkit.Particle;
+import org.bukkit.Sound;
 import org.bukkit.attribute.Attribute;
 import org.bukkit.attribute.AttributeModifier;
 import org.bukkit.entity.Entity;
@@ -91,6 +92,8 @@ public class ShockBlade extends CustomItem {
         Collection<Entity> entities = player.getNearbyEntities(4,2,4);
 
         player.giveExp(-xp);
+
+        player.playSound(player, Sound.ENTITY_GENERIC_EXPLODE,0.1f,1f);
 
         for (Entity entity:entities) {
             if (!(entity instanceof LivingEntity livingEntity)) continue;

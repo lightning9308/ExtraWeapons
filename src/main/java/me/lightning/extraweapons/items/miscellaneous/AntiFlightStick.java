@@ -66,6 +66,10 @@ public class AntiFlightStick extends CustomItem {
 
         Location start = player.getEyeLocation();
         Vector direction = start.getDirection();
+
+        player.playSound(player, Sound.BLOCK_CAMPFIRE_CRACKLE, 1f, 2f);
+        player.playSound(player, Sound.ENTITY_GUARDIAN_ATTACK, 1f, 1.5f);
+
         for (double i = 0; i < 20; i ++) {
             Location point = start.clone().add(direction.clone().multiply(i));
             player.getWorld().spawnParticle(Particle.SMOKE, point, 1, 0, 0, 0, 0);
@@ -75,12 +79,14 @@ public class AntiFlightStick extends CustomItem {
 
         if (!(target instanceof LivingEntity)) return;
 
+        if (target.isOnGround()) return;
+
         Bukkit.getScheduler().runTaskTimer(ExtraWeapons.getPlugin(), task -> {
 
             if (target instanceof Player) {
                 if (((Player) target).getGameMode().equals(GameMode.SPECTATOR)) return;
             }
-            if (!target.getLocation().subtract(0,1,0).getBlock().isEmpty()) {
+            if (target.isOnGround()) {
                 task.cancel();
                 return;
             }

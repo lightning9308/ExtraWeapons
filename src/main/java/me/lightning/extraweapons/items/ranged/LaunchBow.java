@@ -12,6 +12,7 @@ import org.bukkit.Material;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.Player;
 import org.bukkit.event.entity.EntityShootBowEvent;
+import org.bukkit.event.player.PlayerInteractEvent;
 import org.bukkit.inventory.ItemFlag;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.util.Vector;
@@ -66,5 +67,15 @@ public class LaunchBow extends CustomItem {
         shooter.setVelocity(launch);
 
         cooldown.start(shooter, duration);
+    }
+
+    @Override
+    public void rightClick(PlayerInteractEvent e) {
+        Player player = e.getPlayer();
+
+        if (!cooldown.isOver(player)) {
+            player.sendMessage(cooldownMsg.replace("%time%",String.valueOf(cooldown.getRemaining(player))));
+            e.setCancelled(true);
+        }
     }
 }

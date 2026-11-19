@@ -9,6 +9,7 @@ import net.kyori.adventure.text.format.TextColor;
 import net.kyori.adventure.text.format.TextDecoration;
 import org.bukkit.ChatColor;
 import org.bukkit.Material;
+import org.bukkit.Sound;
 import org.bukkit.entity.Player;
 import org.bukkit.event.player.PlayerInteractEvent;
 import org.bukkit.inventory.ItemFlag;
@@ -57,10 +58,13 @@ public class InfiniteBeef extends CustomItem {
         if (cooldownMsg != null) {
             cooldownMsg = ChatColor.translateAlternateColorCodes('&',cooldownMsg);
         }
+
         if (!cooldown.isOver(player)) {
             player.sendMessage(cooldownMsg.replace("%time%",String.valueOf(cooldown.getRemaining(player))));
             return;
         }
+
+        player.playSound(player, Sound.ENTITY_GENERIC_EAT, 0.5f, 1f);
 
         player.setFoodLevel(20);
         cooldown.start(player,duration);

@@ -9,6 +9,8 @@ import net.kyori.adventure.text.format.TextColor;
 import net.kyori.adventure.text.format.TextDecoration;
 import org.bukkit.ChatColor;
 import org.bukkit.Material;
+import org.bukkit.Particle;
+import org.bukkit.Sound;
 import org.bukkit.entity.Player;
 import org.bukkit.event.player.PlayerInteractEvent;
 import org.bukkit.inventory.ItemFlag;
@@ -62,6 +64,14 @@ public class HealingWand extends CustomItem {
         }
 
         player.heal(healAmount);
+
+        player.playSound(player, Sound.BLOCK_NOTE_BLOCK_CHIME, 1f, 1f);
+        Particle.HEART.
+                builder().
+                count(5).
+                offset(0.4,0.2,0.4).
+                location(player.getLocation().add(0,0.5,0)).
+                spawn();
 
         cooldown.start(player,duration);
 

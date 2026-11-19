@@ -47,6 +47,7 @@ public class FrostOrb extends CustomItem {
                         .color(TextColor.color(116, 204, 244))
                         .decoration(TextDecoration.BOLD, true))
                 .flags(ItemFlag.HIDE_ATTRIBUTES, ItemFlag.HIDE_ADDITIONAL_TOOLTIP)
+                .maxStackSize(4)
                 .lore(
                         Component.text("§6§lABILITY: RIGHT CLICK"),
                         Component.text("§7Launch the frozen orb."),
@@ -65,6 +66,8 @@ public class FrostOrb extends CustomItem {
         frostOrb.setAmount(frostOrb.getAmount() - 1);
 
         Snowball snowball = player.launchProjectile(Snowball.class);
+        snowball.setGravity(false);
+        snowball.setVelocity(snowball.getVelocity().multiply(1.4));
         snowball.setMetadata("frost_orb", new FixedMetadataValue(ExtraWeapons.getPlugin(), true));
 
         cooldown.start(player, 0.5);

@@ -1,10 +1,6 @@
 package me.lightning.extraweapons.items.miscellaneous;
 
-import me.lightning.extraweapons.Category;
-import me.lightning.extraweapons.Cooldown;
-import me.lightning.extraweapons.ExtraWeapons;
-import me.lightning.extraweapons.ItemBuilder;
-import me.lightning.extraweapons.Utils;
+import me.lightning.extraweapons.*;
 import me.lightning.extraweapons.items.CustomItem;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.TextColor;
@@ -80,8 +76,15 @@ public class WardenShield extends CustomItem {
 
         //visual and timing of blocking
         player.showTitle(Title.title(Component.empty(), Component.text("\uD83D\uDEE1 \uD83D\uDEE1 \uD83D\uDEE1")
-                 .decoration(TextDecoration.BOLD, true).color(TextColor.color(176, 181, 179))
+                 .decoration(TextDecoration.BOLD, true).color(TextColor.color(30, 60, 100))
                 ,Title.Times.times(Duration.ofMillis(0), Duration.ofMillis((long) (blockingDuration * 1000)), Duration.ofMillis(0))));
+
+        player.playSound(player, Sound.BLOCK_BEACON_ACTIVATE, 1f, 1f);
+
+        Particle.SONIC_BOOM
+                .builder()
+                .location(player.getLocation().add(0, 1, 0))
+                .spawn();
 
         new BukkitRunnable() {
             int ticks = 0;
