@@ -59,7 +59,7 @@ public class WardenShield extends CustomItem {
         Player player = e.getPlayer();
 
         if (blocking.contains(player.getUniqueId())) {
-            player.sendMessage("§cYou are already blocking!");
+            player.sendMessage("§cYou are already blocking.");
             return;
         }
 

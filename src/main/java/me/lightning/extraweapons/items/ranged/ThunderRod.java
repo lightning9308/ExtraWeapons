@@ -41,6 +41,7 @@ public class ThunderRod extends CustomItem {
                         .color(TextColor.color(225, 205, 0))
                         .decoration(TextDecoration.BOLD, true))
                 .flags(ItemFlag.HIDE_ATTRIBUTES, ItemFlag.HIDE_ADDITIONAL_TOOLTIP)
+                .maxStackSize(1)
                 .lore(
                         Component.text("§6§lABILITY: RIGHT CLICK"),
                         Component.text("§7Strikes lightning at the target location,"),

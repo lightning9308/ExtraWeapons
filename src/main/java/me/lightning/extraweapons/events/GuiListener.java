@@ -1,6 +1,6 @@
 package me.lightning.extraweapons.events;
 
-import me.lightning.extraweapons.Gui.Gui;
+import me.lightning.extraweapons.gui.Gui;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.inventory.InventoryClickEvent;

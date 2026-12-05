@@ -1,4 +1,4 @@
-package me.lightning.extraweapons.Gui;
+package me.lightning.extraweapons.gui;
 
 import me.lightning.extraweapons.ItemBuilder;
 import net.kyori.adventure.text.Component;
@@ -20,6 +20,7 @@ public class Gui implements InventoryHolder {
 
     private final Inventory inventory;
     private final ItemStack previousArrow = new ItemBuilder(Material.ARROW).itemName(Component.text("Previous")).clean().build();
+    private final ItemStack backArrow = new ItemBuilder(Material.ARROW).itemName(Component.text("Go Back")).clean().build();
     private final ItemStack nextArrow = new ItemBuilder(Material.ARROW).itemName(Component.text("Next")).clean().build();
     private final ItemStack fillerGlass = new ItemBuilder(Material.BLACK_STAINED_GLASS_PANE).itemName(Component.empty()).hideTooltip(true).clean().build();
     private final GuiItem[] layout;
@@ -67,6 +68,10 @@ public class Gui implements InventoryHolder {
 
     public ItemStack nextArrow() {
         return nextArrow;
+    }
+
+    public ItemStack backArrow() {
+        return backArrow;
     }
 
     public ItemStack fillerGlass() {

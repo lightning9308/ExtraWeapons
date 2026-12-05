@@ -24,10 +24,19 @@ public class Utils {
         ItemMeta meta = item.getItemMeta();
         if (meta == null) return false;
 
-        String id = meta.getPersistentDataContainer().get(Keys.CUSTOMITEM,PersistentDataType.STRING);
+        String id = meta.getPersistentDataContainer().get(Keys.CUSTOMITEM, PersistentDataType.STRING);
         if (id == null) return false;
 
         return id.equals(ID);
+    }
+
+    public static String getItemID (ItemStack item) {
+        if (item == null || item.getType().isAir()) return null;
+
+        ItemMeta meta = item.getItemMeta();
+        if (meta == null) return null;
+
+        return meta.getPersistentDataContainer().get(Keys.CUSTOMITEM, PersistentDataType.STRING);
     }
 
     public static boolean isCustom(ItemStack item) {
@@ -94,5 +103,18 @@ public class Utils {
                 isItem(inv.getChestplate(), setName + "_chestplate") &&
                 isItem(inv.getLeggings(), setName + "_leggings") &&
                 isItem(inv.getBoots(), setName + "_boots");
+    }
+
+    public static ItemStack getCustom(String id) {
+
+        if (ItemRegistry.get(id) != null) {
+            return ItemRegistry.get(id).getItem();
+        }
+
+        if (ArmorRegistry.get(id) != null) {
+            return ArmorRegistry.get(id).getItem();
+        }
+
+        return null;
     }
 }

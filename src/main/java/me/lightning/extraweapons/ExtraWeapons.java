@@ -12,9 +12,11 @@ public final class ExtraWeapons extends JavaPlugin {
     @Override
     public void onEnable() {
         saveDefaultConfig();
+        saveResource("recipes.yml", false);
         plugin = this;
         ItemRegistry.load();
         ArmorRegistry.load();
+        CraftingManager.loadRecipes();
 
         new UpdateChecker(this);
 
@@ -42,6 +44,7 @@ public final class ExtraWeapons extends JavaPlugin {
     @Override
     public void onDisable() {
         Bukkit.getScheduler().cancelTasks(this);
+        CraftingManager.unregisterRecipes();
     }
 
 
