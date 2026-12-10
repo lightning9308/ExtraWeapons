@@ -13,6 +13,8 @@ import org.bukkit.inventory.ItemStack;
 
 import java.io.File;
 import java.io.IOException;
+import java.io.InputStreamReader;
+import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -127,6 +129,31 @@ public class CraftingManager {
     }
 
     public static void loadRecipes() {
+        YamlConfiguration defaults = YamlConfiguration.loadConfiguration(new InputStreamReader(ExtraWeapons.getPlugin().getResource("recipes.yml"), StandardCharsets.UTF_8));
+
+        boolean changed = false;
+
+        for (String id : defaults.getKeys(false)) {
+            if (recipes.contains(id)) continue;
+
+            for (String path : defaults.getKeys(true)) {
+                if (!path.startsWith(id + ".")) continue;
+                if (defaults.isConfigurationSection(path)) continue;
+
+                recipes.set(path, defaults.get(path));
+            }
+
+            changed = true;
+        }
+
+        if (changed) {
+            try {
+                recipes.save(new File(ExtraWeapons.getPlugin().getDataFolder(), "recipes.yml"));
+            } catch (IOException e) {
+                ExtraWeapons.getPlugin().getLogger().warning("Unable to save recipes");
+            }
+        }
+
         for (String id : recipes.getKeys(false)) {
             List<ItemStack> recipe = getIngredients(id, false);
 

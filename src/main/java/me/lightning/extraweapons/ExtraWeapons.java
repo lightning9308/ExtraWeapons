@@ -1,9 +1,17 @@
 package me.lightning.extraweapons;
 
+import dev.dejvokep.boostedyaml.YamlDocument;
+import dev.dejvokep.boostedyaml.settings.dumper.DumperSettings;
+import dev.dejvokep.boostedyaml.settings.general.GeneralSettings;
+import dev.dejvokep.boostedyaml.settings.loader.LoaderSettings;
+import dev.dejvokep.boostedyaml.settings.updater.UpdaterSettings;
 import me.lightning.extraweapons.commands.ExtraWeaponCommand;
 import me.lightning.extraweapons.events.*;
 import org.bukkit.Bukkit;
 import org.bukkit.plugin.java.JavaPlugin;
+
+import java.io.File;
+import java.io.IOException;
 
 public final class ExtraWeapons extends JavaPlugin {
 
@@ -11,9 +19,29 @@ public final class ExtraWeapons extends JavaPlugin {
 
     @Override
     public void onEnable() {
-        saveDefaultConfig();
-        saveResource("recipes.yml", false);
         plugin = this;
+
+        saveDefaultConfig();
+        if (!new File(getDataFolder(), "recipes.yml").exists()) {
+            saveResource("recipes.yml", false);
+        }
+
+
+        try {
+            YamlDocument.create(
+                    new File(getDataFolder(), "config.yml"),
+                    getResource("config.yml"),
+                    GeneralSettings.DEFAULT,
+                    LoaderSettings.builder().setAutoUpdate(true).build(),
+                    DumperSettings.DEFAULT,
+                    UpdaterSettings.builder().setKeepAll(true).build()
+            );
+        } catch (IOException e) {
+            throw new RuntimeException(e);
+        }
+
+        reloadConfig();
+
         ItemRegistry.load();
         ArmorRegistry.load();
         CraftingManager.loadRecipes();

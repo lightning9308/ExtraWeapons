@@ -25,12 +25,20 @@ import java.util.Map;
 import java.util.UUID;
 
 public class CrystalSet {
-    private static final FileConfiguration config = ExtraWeapons.getPlugin().getConfig();
+    private static FileConfiguration config = ExtraWeapons.getPlugin().getConfig();
 
-    static int charges_needed = config.getInt("armor.crystal_set.charges", 100);
-    static double absorption = config.getDouble("armor.crystal_set.absorption", 4);
-    static double damage = config.getDouble("armor.crystal_set.damage", 6);
-    static double push_strength = config.getDouble("armor.crystal_set.push", 3);
+    private static int charges_needed = config.getInt("armor.crystal_set.charges", 100);
+    private static double absorption = config.getDouble("armor.crystal_set.absorption", 4);
+    private static double damage = config.getDouble("armor.crystal_set.damage", 6);
+    private static double push_strength = config.getDouble("armor.crystal_set.push", 3);
+
+    public static void reload() {
+        config = ExtraWeapons.getPlugin().getConfig();
+        charges_needed = config.getInt("armor.crystal_set.charges", 100);
+        absorption = config.getDouble("armor.crystal_set.absorption", 4);
+        damage = config.getDouble("armor.crystal_set.damage", 6);
+        push_strength = config.getDouble("armor.crystal_set.push", 3);
+    }
 
     private static final Map<UUID, Integer> charges = new HashMap<>();
 

@@ -1,14 +1,8 @@
 package me.lightning.extraweapons;
 
 import me.lightning.extraweapons.armor.*;
-import me.lightning.extraweapons.armor.armorsets.crystal.CrystalBoots;
-import me.lightning.extraweapons.armor.armorsets.crystal.CrystalChestplate;
-import me.lightning.extraweapons.armor.armorsets.crystal.CrystalHelmet;
-import me.lightning.extraweapons.armor.armorsets.crystal.CrystalLeggings;
-import me.lightning.extraweapons.armor.armorsets.thunder.ThunderBoots;
-import me.lightning.extraweapons.armor.armorsets.thunder.ThunderChestplate;
-import me.lightning.extraweapons.armor.armorsets.thunder.ThunderHelmet;
-import me.lightning.extraweapons.armor.armorsets.thunder.ThunderLeggings;
+import me.lightning.extraweapons.armor.armorsets.crystal.*;
+import me.lightning.extraweapons.armor.armorsets.thunder.*;
 
 import java.util.Collection;
 import java.util.LinkedHashMap;
@@ -19,6 +13,8 @@ public class ArmorRegistry {
     private static final Map<String, CustomArmor> REGISTRY = new LinkedHashMap<>();
 
     public static void load() {
+        ThunderSet.reload();
+        CrystalSet.reload();
         register(new ThunderHelmet());
         register(new ThunderChestplate());
         register(new ThunderLeggings());

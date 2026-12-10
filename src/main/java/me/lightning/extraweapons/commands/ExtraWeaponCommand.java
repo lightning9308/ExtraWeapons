@@ -72,6 +72,7 @@ public class ExtraWeaponCommand implements CommandExecutor, TabCompleter {
 
         if (subCommand.equalsIgnoreCase("reload")) {
             ExtraWeapons.getPlugin().reloadConfig();
+            Utils.reloadCooldownMsg();
             ItemRegistry.load();
             ArmorRegistry.load();
             player.sendMessage("§8[§6ExtraWeapons§8] §aConfiguration reloaded!");

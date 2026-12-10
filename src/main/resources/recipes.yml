@@ -1,0 +1,943 @@
+infinite_beef:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: COOKED_BEEF
+      amount: 32
+    '1':
+      material: COOKED_BEEF
+      amount: 32
+    '2':
+      material: COOKED_BEEF
+      amount: 32
+    '3':
+      material: COOKED_BEEF
+      amount: 32
+    '4':
+      material: NETHER_STAR
+      amount: 1
+    '5':
+      material: COOKED_BEEF
+      amount: 32
+    '6':
+      material: COOKED_BEEF
+      amount: 32
+    '7':
+      material: COOKED_BEEF
+      amount: 32
+    '8':
+      material: COOKED_BEEF
+      amount: 32
+short_dagger:
+  enabled: true
+  shaped: true
+  ingredients:
+    '4':
+      material: NETHERITE_INGOT
+      amount: 1
+    '6':
+      material: BREEZE_ROD
+      amount: 4
+antiflight_stick:
+  enabled: true
+  shaped: true
+  ingredients:
+    '2':
+      material: END_CRYSTAL
+      amount: 4
+    '4':
+      material: END_CRYSTAL
+      amount: 4
+    '6':
+      material: BLAZE_ROD
+      amount: 1
+thunder_boots:
+  enabled: true
+  shaped: true
+  ingredients:
+    '3':
+      material: COPPER_BLOCK
+      amount: 4
+    '4':
+      material: NETHERITE_BOOTS
+      amount: 1
+    '5':
+      material: COPPER_BLOCK
+      amount: 4
+    '6':
+      material: IRON_BLOCK
+      amount: 2
+    '8':
+      material: IRON_BLOCK
+      amount: 2
+infinite_firework:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: FIREWORK_ROCKET
+      amount: 64
+    '1':
+      material: PHANTOM_MEMBRANE
+      amount: 8
+    '2':
+      material: FIREWORK_ROCKET
+      amount: 64
+    '3':
+      material: PHANTOM_MEMBRANE
+      amount: 8
+    '4':
+      material: NETHER_STAR
+      amount: 1
+    '5':
+      material: PHANTOM_MEMBRANE
+      amount: 8
+    '6':
+      material: FIREWORK_ROCKET
+      amount: 64
+    '7':
+      material: PHANTOM_MEMBRANE
+      amount: 8
+    '8':
+      material: FIREWORK_ROCKET
+      amount: 64
+frost_orb:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: BLUE_ICE
+      amount: 2
+    '1':
+      material: SNOWBALL
+      amount: 4
+    '2':
+      material: BLUE_ICE
+      amount: 2
+    '3':
+      material: SNOWBALL
+      amount: 4
+    '5':
+      material: SNOWBALL
+      amount: 4
+    '6':
+      material: BLUE_ICE
+      amount: 2
+    '7':
+      material: SNOWBALL
+      amount: 4
+    '8':
+      material: BLUE_ICE
+      amount: 2
+crystal_chestplate:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: QUARTZ
+      amount: 32
+    '2':
+      material: QUARTZ
+      amount: 32
+    '3':
+      material: AMETHYST_SHARD
+      amount: 16
+    '4':
+      material: DIAMOND_CHESTPLATE
+      amount: 1
+    '5':
+      material: AMETHYST_SHARD
+      amount: 16
+    '6':
+      material: AMETHYST_SHARD
+      amount: 16
+    '7':
+      material: END_CRYSTAL
+      amount: 1
+    '8':
+      material: AMETHYST_SHARD
+      amount: 16
+gravity_blade:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: WIND_CHARGE
+      amount: 4
+    '1':
+      material: CRYING_OBSIDIAN
+      amount: 4
+    '2':
+      material: WIND_CHARGE
+      amount: 4
+    '3':
+      material: CRYING_OBSIDIAN
+      amount: 4
+    '4':
+      material: IRON_SWORD
+      amount: 1
+    '5':
+      material: CRYING_OBSIDIAN
+      amount: 4
+    '6':
+      material: WIND_CHARGE
+      amount: 4
+    '7':
+      material: CRYING_OBSIDIAN
+      amount: 4
+    '8':
+      material: WIND_CHARGE
+      amount: 4
+thunder_chestplate:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: COPPER_BLOCK
+      amount: 4
+    '2':
+      material: COPPER_BLOCK
+      amount: 4
+    '3':
+      material: IRON_BLOCK
+      amount: 2
+    '4':
+      material: NETHERITE_CHESTPLATE
+      amount: 1
+    '5':
+      material: IRON_BLOCK
+      amount: 2
+    '6':
+      material: IRON_BLOCK
+      amount: 2
+    '7':
+      material: IRON_BLOCK
+      amount: 2
+    '8':
+      material: IRON_BLOCK
+      amount: 2
+ink_bomb:
+  enabled: true
+  shaped: true
+  ingredients:
+    '1':
+      material: INK_SAC
+      amount: 12
+    '3':
+      material: INK_SAC
+      amount: 12
+    '4':
+      material: GUNPOWDER
+      amount: 8
+    '5':
+      material: INK_SAC
+      amount: 12
+    '7':
+      material: INK_SAC
+      amount: 12
+thunder_rod:
+  enabled: true
+  shaped: true
+  ingredients:
+    '1':
+      material: COPPER_BLOCK
+      amount: 4
+    '3':
+      material: COPPER_BLOCK
+      amount: 4
+    '4':
+      material: BREEZE_ROD
+      amount: 8
+    '5':
+      material: COPPER_BLOCK
+      amount: 4
+    '7':
+      material: BREEZE_ROD
+      amount: 8
+photon_visor:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: AMETHYST_SHARD
+      amount: 8
+    '1':
+      material: REDSTONE_BLOCK
+      amount: 4
+    '2':
+      material: AMETHYST_SHARD
+      amount: 8
+    '3':
+      material: REDSTONE_BLOCK
+      amount: 4
+    '4':
+      material: IRON_HELMET
+      amount: 1
+    '5':
+      material: REDSTONE_BLOCK
+      amount: 4
+earthquake_boots:
+  enabled: true
+  shaped: true
+  ingredients:
+    '3':
+      material: NETHERITE_INGOT
+      amount: 1
+    '5':
+      material: NETHERITE_INGOT
+      amount: 1
+    '6':
+      material: OBSIDIAN
+      amount: 4
+    '8':
+      material: OBSIDIAN
+      amount: 4
+crystal_leggings:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: AMETHYST_SHARD
+      amount: 16
+    '1':
+      material: END_CRYSTAL
+      amount: 1
+    '2':
+      material: AMETHYST_SHARD
+      amount: 16
+    '3':
+      material: AMETHYST_SHARD
+      amount: 16
+    '4':
+      material: DIAMOND_LEGGINGS
+      amount: 1
+    '5':
+      material: AMETHYST_SHARD
+      amount: 16
+    '6':
+      material: QUARTZ
+      amount: 32
+    '8':
+      material: QUARTZ
+      amount: 32
+gravity_leggings:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: OBSIDIAN
+      amount: 2
+    '1':
+      material: CRYING_OBSIDIAN
+      amount: 2
+    '2':
+      material: OBSIDIAN
+      amount: 2
+    '3':
+      material: IRON_BLOCK
+      amount: 2
+    '5':
+      material: IRON_BLOCK
+      amount: 2
+    '6':
+      material: IRON_BLOCK
+      amount: 2
+    '8':
+      material: IRON_BLOCK
+      amount: 2
+warden_shield:
+  enabled: true
+  shaped: true
+  ingredients:
+    '1':
+      material: ECHO_SHARD
+      amount: 4
+    '3':
+      material: SCULK
+      amount: 16
+    '4':
+      material: DIAMOND
+      amount: 2
+    '5':
+      material: SCULK
+      amount: 16
+    '7':
+      material: ECHO_SHARD
+      amount: 4
+shortbow:
+  enabled: true
+  shaped: true
+  ingredients:
+    '3':
+      material: FEATHER
+      amount: 16
+    '4':
+      material: BOW
+      amount: 1
+    '5':
+      material: FEATHER
+      amount: 16
+    '7':
+      material: REDSTONE_BLOCK
+      amount: 4
+tracker_bow:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: ENDER_EYE
+      amount: 2
+    '1':
+      material: COMPASS
+      amount: 1
+    '2':
+      material: ENDER_EYE
+      amount: 2
+    '3':
+      material: RECOVERY_COMPASS
+      amount: 1
+    '4':
+      material: BOW
+      amount: 1
+    '5':
+      material: RECOVERY_COMPASS
+      amount: 1
+    '6':
+      material: ENDER_EYE
+      amount: 2
+    '7':
+      material: COMPASS
+      amount: 1
+    '8':
+      material: ENDER_EYE
+      amount: 2
+web_shooter:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: STRING
+      amount: 32
+    '1':
+      material: COBWEB
+      amount: 8
+    '2':
+      material: STRING
+      amount: 32
+    '3':
+      material: COBWEB
+      amount: 8
+    '4':
+      material: DISPENSER
+      amount: 1
+    '5':
+      material: COBWEB
+      amount: 8
+    '6':
+      material: STRING
+      amount: 32
+    '7':
+      material: COBWEB
+      amount: 8
+    '8':
+      material: STRING
+      amount: 32
+speedster_boots:
+  enabled: true
+  shaped: true
+  ingredients:
+    '3':
+      material: DIAMOND
+      amount: 1
+    '4':
+      material: IRON_BOOTS
+      amount: 1
+    '5':
+      material: DIAMOND
+      amount: 1
+    '6':
+      material: FEATHER
+      amount: 32
+    '8':
+      material: FEATHER
+      amount: 32
+last_strike:
+  enabled: true
+  shaped: true
+  ingredients:
+    '1':
+      material: WITHER_ROSE
+      amount: 4
+    '3':
+      material: WITHER_ROSE
+      amount: 4
+    '4':
+      material: NETHERITE_SWORD
+      amount: 1
+    '5':
+      material: WITHER_ROSE
+      amount: 4
+    '7':
+      material: WITHER_ROSE
+      amount: 4
+dual_blades:
+  enabled: true
+  shaped: true
+  ingredients:
+    '1':
+      material: ECHO_SHARD
+      amount: 16
+    '4':
+      material: ECHO_SHARD
+      amount: 16
+    '7':
+      material: BREEZE_ROD
+      amount: 4
+shockwave_chestplate:
+  enabled: true
+  shaped: true
+  ingredients:
+    '1':
+      material: PISTON
+      amount: 1
+    '3':
+      material: PISTON
+      amount: 1
+    '4':
+      material: DIAMOND_CHESTPLATE
+      amount: 1
+    '5':
+      material: PISTON
+      amount: 1
+    '7':
+      material: PISTON
+      amount: 1
+thunder_helmet:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: COPPER_BLOCK
+      amount: 4
+    '1':
+      material: IRON_BLOCK
+      amount: 2
+    '2':
+      material: COPPER_BLOCK
+      amount: 4
+    '3':
+      material: IRON_BLOCK
+      amount: 2
+    '4':
+      material: NETHERITE_HELMET
+      amount: 1
+    '5':
+      material: IRON_BLOCK
+      amount: 2
+launch_bow:
+  enabled: true
+  shaped: true
+  ingredients:
+    '1':
+      material: ENDER_PEARL
+      amount: 8
+    '3':
+      material: PISTON
+      amount: 2
+    '4':
+      material: BOW
+      amount: 1
+    '5':
+      material: PISTON
+      amount: 2
+    '7':
+      material: ENDER_PEARL
+      amount: 8
+molten_leggings:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: MAGMA_BLOCK
+      amount: 8
+    '1':
+      material: MAGMA_BLOCK
+      amount: 8
+    '2':
+      material: MAGMA_BLOCK
+      amount: 8
+    '3':
+      material: BLAZE_POWDER
+      amount: 8
+    '5':
+      material: BLAZE_POWDER
+      amount: 8
+    '6':
+      material: BLAZE_POWDER
+      amount: 8
+    '8':
+      material: BLAZE_POWDER
+      amount: 8
+magnet:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: REDSTONE_BLOCK
+      amount: 2
+    '2':
+      material: LAPIS_BLOCK
+      amount: 2
+    '3':
+      material: IRON_BLOCK
+      amount: 2
+    '5':
+      material: IRON_BLOCK
+      amount: 2
+    '6':
+      material: LAPIS_BLOCK
+      amount: 2
+    '8':
+      material: REDSTONE_BLOCK
+      amount: 2
+blink_dagger:
+  enabled: true
+  shaped: true
+  ingredients:
+    '1':
+      material: CHORUS_FRUIT
+      amount: 8
+    '3':
+      material: ENDER_PEARL
+      amount: 8
+    '4':
+      material: IRON_SWORD
+      amount: 1
+    '5':
+      material: ENDER_PEARL
+      amount: 8
+    '7':
+      material: CHORUS_FRUIT
+      amount: 8
+vampire_blade:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: GHAST_TEAR
+      amount: 4
+    '1':
+      material: NETHER_WART
+      amount: 16
+    '2':
+      material: GHAST_TEAR
+      amount: 4
+    '3':
+      material: FERMENTED_SPIDER_EYE
+      amount: 16
+    '4':
+      material: DIAMOND_SWORD
+      amount: 1
+    '5':
+      material: FERMENTED_SPIDER_EYE
+      amount: 16
+    '6':
+      material: GHAST_TEAR
+      amount: 4
+    '7':
+      material: NETHER_WART
+      amount: 16
+    '8':
+      material: GHAST_TEAR
+      amount: 4
+crystal_boots:
+  enabled: true
+  shaped: true
+  ingredients:
+    '1':
+      material: END_CRYSTAL
+      amount: 1
+    '3':
+      material: AMETHYST_SHARD
+      amount: 16
+    '4':
+      material: DIAMOND_BOOTS
+      amount: 1
+    '5':
+      material: AMETHYST_SHARD
+      amount: 16
+    '6':
+      material: QUARTZ
+      amount: 32
+    '8':
+      material: QUARTZ
+      amount: 32
+berserker_helmet:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: NETHERITE_INGOT
+      amount: 1
+    '1':
+      material: NETHERITE_INGOT
+      amount: 1
+    '2':
+      material: NETHERITE_INGOT
+      amount: 1
+    '3':
+      material: BLAZE_POWDER
+      amount: 8
+    '4':
+      material: DIAMOND_HELMET
+      amount: 1
+    '5':
+      material: BLAZE_POWDER
+      amount: 8
+healing_wand:
+  enabled: true
+  shaped: true
+  ingredients:
+    '2':
+      material: TOTEM_OF_UNDYING
+      amount: 1
+    '4':
+      material: TOTEM_OF_UNDYING
+      amount: 1
+    '6':
+      material: TOTEM_OF_UNDYING
+      amount: 1
+shuriken:
+  enabled: true
+  shaped: true
+  ingredients:
+    '1':
+      material: IRON_INGOT
+      amount: 8
+    '3':
+      material: IRON_INGOT
+      amount: 8
+    '5':
+      material: IRON_INGOT
+      amount: 8
+    '7':
+      material: IRON_INGOT
+      amount: 8
+first_strike:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: GOLD_BLOCK
+      amount: 2
+    '1':
+      material: GOLDEN_APPLE
+      amount: 2
+    '2':
+      material: GOLD_BLOCK
+      amount: 2
+    '3':
+      material: GOLDEN_APPLE
+      amount: 2
+    '4':
+      material: NETHERITE_SWORD
+      amount: 1
+    '5':
+      material: GOLDEN_APPLE
+      amount: 2
+    '6':
+      material: GOLD_BLOCK
+      amount: 2
+    '7':
+      material: GOLDEN_APPLE
+      amount: 2
+    '8':
+      material: GOLD_BLOCK
+      amount: 2
+spring_boots:
+  enabled: true
+  shaped: true
+  ingredients:
+    '3':
+      material: RABBIT_FOOT
+      amount: 8
+    '4':
+      material: DIAMOND_BOOTS
+      amount: 1
+    '5':
+      material: RABBIT_FOOT
+      amount: 8
+    '6':
+      material: SLIME_BLOCK
+      amount: 16
+    '8':
+      material: SLIME_BLOCK
+      amount: 16
+jetpack:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: PHANTOM_MEMBRANE
+      amount: 4
+    '1':
+      material: FEATHER
+      amount: 32
+    '2':
+      material: PHANTOM_MEMBRANE
+      amount: 4
+    '3':
+      material: PHANTOM_MEMBRANE
+      amount: 4
+    '4':
+      material: ELYTRA
+      amount: 1
+    '5':
+      material: PHANTOM_MEMBRANE
+      amount: 4
+    '6':
+      material: FIREWORK_ROCKET
+      amount: 32
+    '7':
+      material: PHANTOM_MEMBRANE
+      amount: 4
+    '8':
+      material: FIREWORK_ROCKET
+      amount: 32
+gravity_chestplate:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: WIND_CHARGE
+      amount: 4
+    '2':
+      material: WIND_CHARGE
+      amount: 4
+    '3':
+      material: CRYING_OBSIDIAN
+      amount: 4
+    '4':
+      material: CRYING_OBSIDIAN
+      amount: 4
+    '5':
+      material: CRYING_OBSIDIAN
+      amount: 4
+    '6':
+      material: WIND_CHARGE
+      amount: 4
+    '7':
+      material: CRYING_OBSIDIAN
+      amount: 4
+    '8':
+      material: WIND_CHARGE
+      amount: 4
+thunder_leggings:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: COPPER_BLOCK
+      amount: 4
+    '1':
+      material: COPPER_BLOCK
+      amount: 4
+    '2':
+      material: COPPER_BLOCK
+      amount: 4
+    '3':
+      material: IRON_BLOCK
+      amount: 2
+    '4':
+      material: NETHERITE_LEGGINGS
+      amount: 1
+    '5':
+      material: IRON_BLOCK
+      amount: 2
+    '6':
+      material: IRON_BLOCK
+      amount: 2
+    '8':
+      material: IRON_BLOCK
+      amount: 2
+crystal_helmet:
+  enabled: true
+  shaped: true
+  ingredients:
+    '0':
+      material: AMETHYST_SHARD
+      amount: 16
+    '1':
+      material: END_CRYSTAL
+      amount: 1
+    '2':
+      material: AMETHYST_SHARD
+      amount: 16
+    '3':
+      material: QUARTZ
+      amount: 32
+    '4':
+      material: DIAMOND_HELMET
+      amount: 1
+    '5':
+      material: QUARTZ
+      amount: 32
+molten_edge:
+  enabled: true
+  shaped: true
+  ingredients:
+    '1':
+      material: MAGMA_CREAM
+      amount: 12
+    '4':
+      material: MAGMA_CREAM
+      amount: 12
+    '7':
+      material: BLAZE_ROD
+      amount: 1
+shock_blade:
+  enabled: true
+  shaped: true
+  ingredients:
+    '1':
+      material: TNT
+      amount: 24
+    '4':
+      material: FIRE_CHARGE
+      amount: 8
+    '7':
+      material: LIGHTNING_ROD
+      amount: 4
+titan_chestplate:
+  enabled: true
+  shaped: true
+  ingredients:
+    '1':
+      material: NETHERITE_INGOT
+      amount: 1
+    '3':
+      material: OBSIDIAN
+      amount: 8
+    '4':
+      material: NETHERITE_CHESTPLATE
+      amount: 1
+    '5':
+      material: OBSIDIAN
+      amount: 8
+    '7':
+      material: NETHERITE_INGOT
+      amount: 1
+longsword:
+  enabled: true
+  shaped: true
+  ingredients:
+    '1':
+      material: NETHER_STAR
+      amount: 1
+    '4':
+      material: NETHER_STAR
+      amount: 1
+    '7':
+      material: BREEZE_ROD
+      amount: 1

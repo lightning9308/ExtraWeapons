@@ -22,10 +22,16 @@ import java.time.Duration;
 import java.util.*;
 
 public class ThunderSet {
-    private static final FileConfiguration config = ExtraWeapons.getPlugin().getConfig();
+    private static FileConfiguration config = ExtraWeapons.getPlugin().getConfig();
 
-    static double bonus_speed = config.getDouble("armor.thunder_set.bonus_speed", 0.5);
-    static double bonus_damage = config.getDouble("armor.thunder_set.bonus_damage", 0.3);
+    private static double bonus_speed = config.getDouble("armor.thunder_set.bonus_speed", 0.5);
+    private static double bonus_damage = config.getDouble("armor.thunder_set.bonus_damage", 0.3);
+
+    public static void reload() {
+        config = ExtraWeapons.getPlugin().getConfig();
+        bonus_speed = config.getDouble("armor.thunder_set.bonus_speed", 0.5);
+        bonus_damage = config.getDouble("armor.thunder_set.bonus_damage", 0.3);
+    }
 
     static Cooldown cooldown = new Cooldown();
 
@@ -126,4 +132,6 @@ public class ThunderSet {
         kb.removeModifier(Keys.stats("thunder_set"));
         damage.removeModifier(Keys.stats("thunder_set"));
     }
+
+
 }

@@ -51,7 +51,7 @@ public class ShortDagger extends CustomItem {
                 Component.text("§7Damage: §c+%s".formatted(baseDamage).replace(".0","")),
                 Component.empty(),
                 Component.text("§6§lPASSIVE"),
-                Component.text("§7Deals §c2x damage §7when striking"),
+                Component.text("§7Deals §c2x damage §7when hitting"),
                 Component.text("§7an enemy from behind."))
                 .build();
     }

@@ -11,8 +11,13 @@ import org.bukkit.inventory.meta.ItemMeta;
 import org.bukkit.persistence.PersistentDataType;
 
 public class Utils {
-    static FileConfiguration config = ExtraWeapons.getPlugin().getConfig();
-    static String cooldownMsg = config.getString("messages.cooldown", "&cAbility on cooldown for &e%time%s&c.");
+    private static FileConfiguration config = ExtraWeapons.getPlugin().getConfig();
+    private static String cooldownMsg = config.getString("messages.cooldown", "&cAbility on cooldown for &e%time%s&c.");
+
+    public static void reloadCooldownMsg() {
+        config = ExtraWeapons.getPlugin().getConfig();
+        cooldownMsg = config.getString("messages.cooldown", "&cAbility on cooldown for &e%time%s&c.");
+    }
 
     public static String cooldownMsg(String remaining) {
         return ChatColor.translateAlternateColorCodes('&',cooldownMsg).replace("%time%",remaining);
