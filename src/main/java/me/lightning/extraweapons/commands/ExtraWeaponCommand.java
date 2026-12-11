@@ -5,6 +5,7 @@ import me.lightning.extraweapons.armor.CustomArmor;
 import me.lightning.extraweapons.gui.CraftingGui;
 import me.lightning.extraweapons.gui.ItemsGui;
 import me.lightning.extraweapons.items.CustomItem;
+import org.bukkit.Bukkit;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;
@@ -25,12 +26,10 @@ public class ExtraWeaponCommand implements CommandExecutor, TabCompleter {
     @Override
     public boolean onCommand(@NotNull CommandSender sender, @NotNull Command command, @NotNull String s, @NotNull String[] args) {
 
-        if (!(sender instanceof Player player)) return true;
-
         String helpMsg = """
                 §8§m§l----------------§6§lExtraWeapons§8§m§l----------------
                 §5
-                §8§l» §6/extraweapons get <item> §7- §fGet a custom item
+                §8§l» §6/extraweapons get <item> [player] §7- §fGet a custom item
                 §8§l» §6/extraweapons reload     §7- §fReload configuration
                 §8§l» §6/extraweapons menu       §7- §fOpen the custom items menu
                 §8§l» §6/extraweapons recipe edit <item> §7- §fEdit a recipe
@@ -40,7 +39,7 @@ public class ExtraWeaponCommand implements CommandExecutor, TabCompleter {
                 """;
 
         if (args.length == 0) {
-            player.sendMessage(helpMsg);
+            sender.sendMessage(helpMsg);
             return true;
         }
 
@@ -48,22 +47,42 @@ public class ExtraWeaponCommand implements CommandExecutor, TabCompleter {
 
         if (subCommand.equalsIgnoreCase("get")) {
             if (args.length < 2) {
-                player.sendMessage("§8[§6ExtraWeapons§8] §cUsage: /extraweapons get <item>");
+                sender.sendMessage("§8[§6ExtraWeapons§8] §cUsage: /extraweapons get <item> [player]");
                 return true;
             }
 
-            String itemName = args[1];
+            Player target;
 
-            ItemStack item = Utils.getCustom(itemName);
+            if (args.length > 2) {
+                target = Bukkit.getPlayerExact(args[2]);
 
-            if (item != null) {
-                player.getInventory().addItem(item);
+                if (target == null) {
+                    sender.sendMessage("§8[§6ExtraWeapons§8] §cPlayer not found.");
+                    return true;
+                }
+
+            } else if (sender instanceof Player player) {
+                target = player;
+            } else {
+                sender.sendMessage("§8[§6ExtraWeapons§8] §cUsage: /extraweapons get <item> <player>");
                 return true;
             }
 
-            player.sendMessage("§8[§6ExtraWeapons§8] §cItem doesn't exist.");
+            ItemStack item = Utils.getCustom(args[1]);
+
+            if (item == null) {
+                sender.sendMessage("§8[§6ExtraWeapons§8] §cItem doesn't exist.");
+                return true;
+            }
+
+            String itemName = StringUtils.capitaliseAllWords(args[1].replace("_", " "));
+
+            target.getInventory().addItem(item);
+            sender.sendMessage("§8[§6ExtraWeapons§8] §a" + itemName + " has been given to " + target.getName() + ".");
             return true;
         }
+
+        if (!(sender instanceof Player player)) return true;
 
         if (subCommand.equalsIgnoreCase("menu")) {
             ItemsGui.mainGui().open(player);
@@ -75,7 +94,7 @@ public class ExtraWeaponCommand implements CommandExecutor, TabCompleter {
             Utils.reloadCooldownMsg();
             ItemRegistry.load();
             ArmorRegistry.load();
-            player.sendMessage("§8[§6ExtraWeapons§8] §aConfiguration reloaded!");
+            player.sendMessage("§8[§6ExtraWeapons§8] §aConfig reloaded.");
 
             return true;
         }
@@ -151,7 +170,16 @@ public class ExtraWeaponCommand implements CommandExecutor, TabCompleter {
         final List<String> validArgs = new ArrayList<>();
 
         if (args[0].equalsIgnoreCase("get")) {
-            return StringUtil.copyPartialMatches(args[1], allItems, validArgs);
+            if (args.length == 2) {
+                return StringUtil.copyPartialMatches(args[1], allItems, validArgs);
+            }
+
+            if (args.length == 3) {
+                List<String> players = Bukkit.getOnlinePlayers().stream().map(Player::getName).toList();
+                return StringUtil.copyPartialMatches(args[2], players, validArgs);
+            }
+
+            return List.of();
         }
 
         if (args[0].equalsIgnoreCase("recipe")) {

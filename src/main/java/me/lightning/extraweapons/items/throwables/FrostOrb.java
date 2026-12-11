@@ -67,6 +67,7 @@ public class FrostOrb extends CustomItem {
 
         Snowball snowball = player.launchProjectile(Snowball.class);
         snowball.setGravity(false);
+        snowball.setPersistent(false);
         snowball.setVelocity(snowball.getVelocity().multiply(1.4));
         snowball.setMetadata("frost_orb", new FixedMetadataValue(ExtraWeapons.getPlugin(), true));
 
