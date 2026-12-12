@@ -246,6 +246,29 @@ public class CraftingManager {
         }
     }
 
+    public static void setAllEnabled(boolean enabled) {
+        for (String id : recipes.getKeys(false)) {
+            recipes.set(id + ".enabled", enabled);
+
+            ItemStack result = Utils.getCustom(id);
+            if (result == null) continue;
+
+            addRecipe(
+                    getIngredients(id, false),
+                    getIngredientsAmounts(id),
+                    result,
+                    isShaped(id),
+                    enabled
+            );
+        }
+
+        try {
+            recipes.save(new File(ExtraWeapons.getPlugin().getDataFolder(), "recipes.yml"));
+        } catch (IOException e) {
+            ExtraWeapons.getPlugin().getLogger().warning("Unable to save recipes");
+        }
+    }
+
     public static void unregisterRecipes() {
         craftingLib.getRecipeManager().unregisterAll();
     }

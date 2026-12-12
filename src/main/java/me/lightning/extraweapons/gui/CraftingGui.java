@@ -11,6 +11,7 @@ import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemFlag;
 import org.bukkit.inventory.ItemStack;
+import org.codehaus.plexus.util.StringUtils;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -79,17 +80,24 @@ public class CraftingGui {
 
         if (category != Category.ARMOR && category != Category.ARMOR_SET) {
             for (CustomItem customItem : ItemRegistry.getAll()) {
-                ItemStack item = customItem.getItem();
 
                 if (customItem.category() == category) {
-                    categoryGui.addItem(item, e -> recipeGui(customItem.getItem(), categoryGui(category)).open((Player) e.getWhoClicked()));
+                    categoryGui.addItem(new ItemBuilder(customItem.getItem())
+                            .clean()
+                            .appendLore(Component.text("§7§l──────────"))
+                            .appendLore(Component.text("§aClick to edit recipe"))
+                            .build(), e -> recipeGui(customItem.getItem(), categoryGui(category)).open((Player) e.getWhoClicked()));
                 }
             }
         } else {
             for (CustomArmor armor : ArmorRegistry.getAll()) {
 
                 if (armor.category() == category) {
-                    categoryGui.addItem(armor.getItem(), e -> recipeGui(armor.getItem(), categoryGui(category)).open((Player) e.getWhoClicked()));
+                    categoryGui.addItem(new ItemBuilder(armor.getItem())
+                            .clean()
+                            .appendLore(Component.text("§7§l──────────"))
+                            .appendLore(Component.text("§aClick to edit recipe"))
+                            .build(), e -> recipeGui(armor.getItem(), categoryGui(category)).open((Player) e.getWhoClicked()));
                 }
             }
         }
@@ -118,8 +126,10 @@ public class CraftingGui {
                 19, 20, 21,
                 28, 29, 30
         );
+
+        String itemName = StringUtils.capitaliseAllWords(Utils.getItemID(result).replace("_", " "));
         
-        Gui recipeGui = new Gui(Component.text("Recipe"), 6);
+        Gui recipeGui = new Gui(Component.text(itemName + " Recipe"), 6);
         AtomicBoolean shaped = new AtomicBoolean(CraftingManager.isShaped(Utils.getItemID(result)));
         AtomicBoolean enabled = new AtomicBoolean(CraftingManager.isEnabled(Utils.getItemID(result)));
 

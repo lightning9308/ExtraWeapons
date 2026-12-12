@@ -34,6 +34,8 @@ public class ExtraWeaponCommand implements CommandExecutor, TabCompleter {
                 §8§l» §6/extraweapons menu       §7- §fOpen the custom items menu
                 §8§l» §6/extraweapons recipe edit <item> §7- §fEdit a recipe
                 §8§l» §6/extraweapons recipe menu §7- §fOpen recipe menu
+                §8§l» §6/extraweapons recipe enableAll §7- §fEnable all recipes
+                §8§l» §6/extraweapons recipe disableAll §7- §fDisable all recipes
                 §8§l» §6/extraweapons recipe enable/disable <item> §7- §fToggle recipe
                 §8§m§l--------------------------------------------
                 """;
@@ -146,6 +148,13 @@ public class ExtraWeaponCommand implements CommandExecutor, TabCompleter {
                 CraftingGui.mainGui().open(player);
                 return true;
             }
+
+            if (recipeSubCommand.equalsIgnoreCase("enableAll") || recipeSubCommand.equalsIgnoreCase("disableAll")) {
+
+                CraftingManager.setAllEnabled(recipeSubCommand.equalsIgnoreCase("enableAll"));
+                player.sendMessage("§8[§6ExtraWeapons§8] §aAll recipes have been " + recipeSubCommand.toLowerCase().replace("all","d") + ".");
+                return true;
+            }
         }
 
         player.sendMessage(helpMsg);
@@ -183,7 +192,7 @@ public class ExtraWeaponCommand implements CommandExecutor, TabCompleter {
         }
 
         if (args[0].equalsIgnoreCase("recipe")) {
-            final List<String> RECIPE_SUBCOMMANDS = List.of("enable", "disable", "edit", "menu");
+            final List<String> RECIPE_SUBCOMMANDS = List.of("enable", "disable", "edit", "menu", "enableAll", "disableAll");
 
             if (args.length == 2) {
                 return StringUtil.copyPartialMatches(args[1], RECIPE_SUBCOMMANDS, validArgs);
