@@ -1,23 +1,28 @@
-## ExtraWeapons
+![Banner](https://cdn.modrinth.com/data/cached_images/5a85d3baa8f78ba76681310d3d60981f3df0e465_0.webp)
 
-ExtraWeapons adds **35+** unique weapons, armor, and items.
+Over **35** unique weapons, armor, and utility items.  
 Perfect for SMP servers and RPG servers.
 
-![Player using the AntiFlight Stick on a flying bee](https://cdn.modrinth.com/data/cached_images/e0aa621e95d6a2b9732c87f92183a27e8485e46e.gif)
-
 ### Features
-- Custom weapons
-- Custom armor
-- Custom items
-- Configurable stats
+- Custom abilities and passives
+- Customizable stats
+- In-game recipe editor
+- Default recipes
 
 ## Commands
 
-| Command |Permission| Description |
-|-|-|-|
-|`/extraweapons get <item>`|extraweapons.admin|Get custom item|
-|`/extraweapons reload`|extraweapons.admin|Reload configs (right/left click held item to update lore)|
-|`/extraweapons menu`|extraweapons.admin|Opens a menu containing all custom items|
+All commands require `extraweapons.admin` permission.
 
-### Supported Version
- 1.21.x - 26.3
+| Command                              | Description                                                 |
+|--------------------------------------|-------------------------------------------------------------|
+| `/ew get <item> [player]`            | Give a custom item                                          |
+| `/ew reload`                         | Reload the config. Left or right click an item to update it |
+| `/ew menu`                           | Open a menu with every custom item                          |
+| `/ew recipe menu`                    | Open the recipes menu                                       |
+| `/ew recipe edit <item>`             | Edit a recipe                                               |
+| `/ew recipe enableAll / disableAll`  | Toggle all recipes                                          |
+| `/ew recipe enable / disable <item>` | Toggle a recipe                                             |
+
+### Support
+
+Report a bug or suggest a feature on the [Issue tracker](https://github.com/lightning9308/ExtraWeapons/issues).

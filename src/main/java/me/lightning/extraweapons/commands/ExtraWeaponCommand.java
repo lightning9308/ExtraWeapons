@@ -33,7 +33,7 @@ public class ExtraWeaponCommand implements CommandExecutor, TabCompleter {
                 §8§l» §6/extraweapons reload     §7- §fReload configuration
                 §8§l» §6/extraweapons menu       §7- §fOpen the custom items menu
                 §8§l» §6/extraweapons recipe edit <item> §7- §fEdit a recipe
-                §8§l» §6/extraweapons recipe menu §7- §fOpen recipe menu
+                §8§l» §6/extraweapons recipe menu §7- §fOpens the recipe menu
                 §8§l» §6/extraweapons recipe enableAll §7- §fEnable all recipes
                 §8§l» §6/extraweapons recipe disableAll §7- §fDisable all recipes
                 §8§l» §6/extraweapons recipe enable/disable <item> §7- §fToggle recipe
